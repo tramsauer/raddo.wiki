@@ -3,7 +3,7 @@
 
 This wiki gives additional information on usage and available parameters and also limitations of raddo.
 
-- Use Cases [TBD]
-- Limitations [TBD]
+- [Further Usage](https://github.com/tramsauer/raddo/wiki/Further-Usage-Information) [TBD]
+- [Limitations](https://github.com/tramsauer/raddo/wiki/Limitations) [TBD]
 
 
